@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "TTT",
+    "TNT",
+    " S "
+  ],
+  "key": {
+    "T": {
+      "item": "wolfboss:stormfang_tusk"
+    },
+    "N": {
+      "item": "minecraft:netherite_ingot"
+    },
+    "S": {
+      "item": "minecraft:blaze_rod"
+    }
+  },
+  "result": {
+    "item": "wolfboss:stormfang_hammer",
+    "count": 1
+  }
+}

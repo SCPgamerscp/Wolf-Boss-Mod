@@ -1,0 +1,29 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "OGB",
+    "EDE",
+    "BGO"
+  ],
+  "key": {
+    "O": {
+      "item": "minecraft:oak_sapling"
+    },
+    "B": {
+      "item": "minecraft:birch_sapling"
+    },
+    "G": {
+      "item": "minecraft:gold_block"
+    },
+    "D": {
+      "item": "minecraft:diamond"
+    },
+    "E": {
+      "item": "minecraft:emerald"
+    }
+  },
+  "result": {
+    "item": "wolfboss:sanctuary_sapling",
+    "count": 1
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "RRR",
+    "RPR",
+    "RRR"
+  ],
+  "key": {
+    "R": {
+      "item": "minecraft:rotten_flesh"
+    },
+    "P": {
+      "item": "wolfboss:wolf_pelt"
+    }
+  },
+  "result": {
+    "item": "wolfboss:underworld_offering",
+    "count": 1
+  }
+}

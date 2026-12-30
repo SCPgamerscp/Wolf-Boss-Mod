@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/handheld",
+  "textures": {
+    "layer0": "wolfboss:item/wolf_king_greatsword"
+  }
+}

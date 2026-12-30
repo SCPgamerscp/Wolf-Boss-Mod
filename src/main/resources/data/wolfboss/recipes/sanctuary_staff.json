@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " AE",
+    " GA",
+    "S  "
+  ],
+  "key": {
+    "A": {
+      "item": "wolfboss:deer_king_antler"
+    },
+    "E": {
+      "item": "minecraft:emerald_block"
+    },
+    "G": {
+      "item": "minecraft:gold_block"
+    },
+    "S": {
+      "item": "minecraft:stick"
+    }
+  },
+  "result": {
+    "item": "wolfboss:sanctuary_staff",
+    "count": 1
+  }
+}

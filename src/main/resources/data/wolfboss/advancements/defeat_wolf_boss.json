@@ -1,0 +1,27 @@
+{
+  "parent": "wolfboss:root",
+  "display": {
+    "icon": {
+      "item": "wolfboss:wolf_king_fang"
+    },
+    "title": {
+      "translate": "advancement.wolfboss.defeat.title"
+    },
+    "description": {
+      "translate": "advancement.wolfboss.defeat.desc"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "criteria": {
+    "killed_wolf_boss": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "type": "wolfboss:wolf_boss"
+        }
+      }
+    }
+  }
+}

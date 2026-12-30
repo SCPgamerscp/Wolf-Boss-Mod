@@ -1,0 +1,27 @@
+{
+  "parent": "wolfboss:root",
+  "display": {
+    "icon": {
+      "item": "wolfboss:deer_king_antler"
+    },
+    "title": {
+      "translate": "advancement.wolfboss.defeat_deer.title"
+    },
+    "description": {
+      "translate": "advancement.wolfboss.defeat_deer.desc"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "criteria": {
+    "killed_deer_king": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "type": "wolfboss:deer_king"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " F ",
+    " F ",
+    " N "
+  ],
+  "key": {
+    "F": {
+      "item": "wolfboss:wolf_king_fang"
+    },
+    "N": {
+      "item": "minecraft:netherite_sword"
+    }
+  },
+  "result": {
+    "item": "wolfboss:wolf_king_greatsword",
+    "count": 1
+  }
+}

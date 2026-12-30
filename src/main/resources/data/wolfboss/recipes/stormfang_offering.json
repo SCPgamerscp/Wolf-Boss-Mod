@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "LPL",
+    "PIP",
+    "LPL"
+  ],
+  "key": {
+    "P": {
+      "item": "minecraft:cooked_porkchop"
+    },
+    "L": {
+      "item": "minecraft:leather"
+    },
+    "I": {
+      "item": "minecraft:iron_block"
+    }
+  },
+  "result": {
+    "item": "wolfboss:stormfang_offering",
+    "count": 1
+  }
+}

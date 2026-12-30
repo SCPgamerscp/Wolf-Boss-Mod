@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "GGG",
+    "GFG",
+    "GGG"
+  ],
+  "key": {
+    "G": {
+      "item": "minecraft:gold_ingot"
+    },
+    "F": {
+      "item": "wolfboss:forest_offering"
+    }
+  },
+  "result": {
+    "item": "wolfboss:bear_king_offering",
+    "count": 1
+  }
+}

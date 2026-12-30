@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    [
+      {
+        "item": "minecraft:beef"
+      },
+      {
+        "item": "minecraft:cooked_beef"
+      }
+    ],
+    {
+      "item": "wolfboss:rice"
+    }
+  ],
+  "result": {
+    "item": "wolfboss:gyudon",
+    "count": 1
+  }
+}

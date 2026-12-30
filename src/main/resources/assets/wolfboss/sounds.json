@@ -1,0 +1,107 @@
+{
+  "music.boss_bgm": {
+    "subtitle": "subtitles.wolfboss.music.boss_bgm",
+    "sounds": [
+      {
+        "name": "wolfboss:boss_bgm",
+        "stream": true
+      }
+    ]
+  },
+  "music.sanctuary_bgm": {
+    "subtitle": "subtitles.wolfboss.music.sanctuary_bgm",
+    "sounds": [
+      {
+        "name": "wolfboss:sanctuary_bgm",
+        "stream": true
+      }
+    ]
+  },
+  "music.boar_bgm": {
+    "subtitle": "subtitles.wolfboss.music.boar_bgm",
+    "sounds": [
+      {
+        "name": "wolfboss:boar_bgm",
+        "stream": true
+      }
+    ]
+  },
+  "entity.boar_king.roar": {
+    "subtitle": "subtitles.wolfboss.entity.boar_king.roar",
+    "sounds": [
+      "wolfboss:boar_roar"
+    ]
+  },
+  "entity.boar_king.stomp": {
+    "subtitle": "subtitles.wolfboss.entity.boar_king.stomp",
+    "sounds": [
+      "wolfboss:boar_stomp"
+    ]
+  },
+  "entity.boar_king.stun": {
+    "subtitle": "subtitles.wolfboss.entity.boar_king.stun",
+    "sounds": [
+      "wolfboss:boar_stun"
+    ]
+  },
+  "entity.boar_king.rock_smash": {
+    "subtitle": "subtitles.wolfboss.entity.boar_king.rock_smash",
+    "sounds": [
+      "wolfboss:rock_smash"
+    ]
+  },
+  "entity.boar_king.rock_throw": {
+    "subtitle": "subtitles.wolfboss.entity.boar_king.rock_throw",
+    "sounds": [
+      "wolfboss:rock_throw"
+    ]
+  },
+  "entity.boar_king.parry_clang": {
+    "subtitle": "subtitles.wolfboss.entity.boar_king.parry_clang",
+    "sounds": [
+      "wolfboss:parry_clang"
+    ]
+  },
+  "entity.boar_king.thunder": {
+    "subtitle": "subtitles.wolfboss.entity.boar_king.thunder",
+    "sounds": [
+      "wolfboss:boar_thunder"
+    ]
+  },
+  "music.gravehound_bgm": {
+    "subtitle": "subtitles.wolfboss.music.gravehound_bgm",
+    "sounds": [
+      {
+        "name": "wolfboss:gravehound_bgm",
+        "stream": true
+      }
+    ]
+  },
+  "music.taion_bgm": {
+    "subtitle": "subtitles.wolfboss.music.taion_bgm",
+    "sounds": [
+      {
+        "name": "wolfboss:taion_bgm",
+        "stream": true
+      }
+    ]
+  },
+  "music.bear_king_bgm": {
+    "subtitle": "subtitles.wolfboss.music.bear_king_bgm",
+    "sounds": [
+      {
+        "name": "wolfboss:bear_king_bgm",
+        "stream": true
+      }
+    ]
+  },
+  "music.erimaki_dragon_bgm": {
+    "subtitle": "subtitles.wolfboss.music.erimaki_dragon_bgm",
+    "sounds": [
+      {
+        "name": "wolfboss:erimaki_dragon_bgm",
+        "stream": true
+      }
+    ]
+  }
+}

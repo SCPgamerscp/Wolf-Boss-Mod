@@ -1,0 +1,55 @@
+{
+  "parent": "wolfboss:root",
+  "display": {
+    "icon": {
+      "item": "wolfboss:stormfang_hammer"
+    },
+    "title": {
+      "translate": "advancement.wolfboss.three_kings_conqueror.title"
+    },
+    "description": {
+      "translate": "advancement.wolfboss.three_kings_conqueror.desc"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": true
+  },
+  "criteria": {
+    "killed_wolf_boss": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "type": "wolfboss:wolf_boss"
+        }
+      }
+    },
+    "killed_deer_king": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "type": "wolfboss:deer_king"
+        }
+      }
+    },
+    "killed_boar_king": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "type": "wolfboss:boar_king"
+        }
+      }
+    }
+  },
+  "requirements": [
+    [
+      "killed_wolf_boss"
+    ],
+    [
+      "killed_deer_king"
+    ],
+    [
+      "killed_boar_king"
+    ]
+  ]
+}

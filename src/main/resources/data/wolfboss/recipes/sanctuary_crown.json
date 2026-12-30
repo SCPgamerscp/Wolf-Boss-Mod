@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "AEA",
+    "AGA",
+    "   "
+  ],
+  "key": {
+    "A": {
+      "item": "wolfboss:deer_king_antler"
+    },
+    "E": {
+      "item": "minecraft:emerald"
+    },
+    "G": {
+      "item": "minecraft:netherite_helmet"
+    }
+  },
+  "result": {
+    "item": "wolfboss:sanctuary_crown",
+    "count": 1
+  }
+}

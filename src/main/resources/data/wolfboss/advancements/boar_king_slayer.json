@@ -1,0 +1,27 @@
+{
+  "parent": "wolfboss:root",
+  "display": {
+    "icon": {
+      "item": "wolfboss:stormfang_tusk"
+    },
+    "title": {
+      "translate": "advancement.wolfboss.boar_king_slayer.title"
+    },
+    "description": {
+      "translate": "advancement.wolfboss.boar_king_slayer.desc"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "criteria": {
+    "killed_boar_king": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "type": "wolfboss:boar_king"
+        }
+      }
+    }
+  }
+}

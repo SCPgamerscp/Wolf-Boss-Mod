@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "F F",
+    "FCF",
+    "WWW"
+  ],
+  "key": {
+    "F": {
+      "item": "wolfboss:wolf_king_fang"
+    },
+    "C": {
+      "item": "minecraft:netherite_chestplate"
+    },
+    "W": {
+      "item": "minecraft:white_wool"
+    }
+  },
+  "result": {
+    "item": "wolfboss:wolf_king_cloak",
+    "count": 1
+  }
+}
