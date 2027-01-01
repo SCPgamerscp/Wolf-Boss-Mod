@@ -354,7 +354,7 @@ public class DeerKingEntity extends Monster implements GeoEntity {
                     List<LivingEntity> inField = sl.getEntitiesOfClass(LivingEntity.class, box, LivingEntity::isAlive);
                     for (LivingEntity e : inField) {
                         if (e == this || e instanceof DeerMinionEntity) {
-                            e.heal(4.0F);
+                            e.heal(1.0F);
                         } else {
                             e.addEffect(new MobEffectInstance(MobEffects.WEAKNESS, 50, 1));
                             e.addEffect(new MobEffectInstance(MobEffects.GLOWING, 50, 0));

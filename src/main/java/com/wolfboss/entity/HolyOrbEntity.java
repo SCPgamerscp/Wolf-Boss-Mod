@@ -107,7 +107,7 @@ public class HolyOrbEntity extends Entity {
             });
             if (!hits.isEmpty()) {
                 for (LivingEntity target : hits) {
-                    target.hurt(owner != null ? this.damageSources().indirectMagic(this, owner) : this.damageSources().magic(), this.damage);
+                    target.hurt(owner != null ? this.damageSources().mobAttack(owner) : this.damageSources().magic(), this.damage);
                 }
                 if (this.level() instanceof ServerLevel sl) {
                     sl.sendParticles(ParticleTypes.FLASH, this.getX(), this.getY(), this.getZ(), 1, 0, 0, 0, 0);
