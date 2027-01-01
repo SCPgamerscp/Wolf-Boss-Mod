@@ -1,6 +1,6 @@
 [日本語](README.md) | **English**
 
-# Okami Juouden — Legend of the Sovereign Beasts (Wolf Boss Mod)
+# wolfboss
 
 An ultra-challenging multi-boss mod for **Minecraft Forge 1.20.1**.  
 Adds **7 custom sovereign beasts, yokai, and a true final boss** powered by **GeckoLib 4**, featuring custom 3D models, multi-phase transformations, dedicated boss BGM, camera shake, custom debuffs, and high-tier elixirs & supreme treats.
@@ -8,7 +8,7 @@ Adds **7 custom sovereign beasts, yokai, and a true final boss** powered by **Ge
 - **Minecraft Version**: `1.20.1` (Forge `47.3.0` or higher)
 - **Required Dependency**: [GeckoLib 4](https://www.curseforge.com/minecraft/mc-mods/geckolib) (`4.4.9` recommended)
 - **Mod ID**: `wolfboss`
-- **Current Version**: `8.0.5`
+- **Current Version**: `8.0.6`
 
 ## Key Features
 
@@ -40,7 +40,7 @@ Adds **7 custom sovereign beasts, yokai, and a true final boss** powered by **Ge
 
 1. Install **Minecraft Forge `47.3.0` or higher** for Minecraft `1.20.1`.
 2. Place **GeckoLib 4 (`4.4.9`)** into your `mods` folder.
-3. Place `wolfboss-8.0.5.jar` from Releases into your `mods` folder.
+3. Place `wolfboss-8.0.6.jar` from Releases into your `mods` folder.
 4. Launch Minecraft and craft the summoning items (or grab them from the Creative tab).
 
 ## Building from Source (Developers)
@@ -55,7 +55,7 @@ git clone <repository-url>
 cd <repository-directory>
 gradle build
 ```
-The compiled mod JAR will be output to `build/libs/wolfboss-8.0.5.jar`.
+The compiled mod JAR will be output to `build/libs/wolfboss-8.0.6.jar`.
 
 ## Project Structure
 

@@ -4,15 +4,17 @@ license="All Rights Reserved"
 
 [[mods]]
 modId="wolfboss"
-version="8.0.5"
-displayName="Five Sovereign Beasts (Wolf, Deer, Boar, Gravehound & Taion)"
+version="8.0.6"
+displayName="wolfboss"
 description='''
-Quintuple GeckoLib 4 Boss Mod for Minecraft Forge 1.20.1 featuring:
+Seven-Boss GeckoLib 4 Mod for Minecraft Forge 1.20.1 featuring:
 1) King of the Wolf Pack (群狼の王)
 2) Sanctuary Deer King (聖域の鹿王)
 3) Stormfang Rock Boar King (嵐牙の岩猪王)
 4) Gravehound of the Underworld (冥府の四頭犬)
-5) Daiyokai Taion (大妖怪タイオン) & Taion's Minions - 5-Phase Boss with Touhou-style Japanese Orchestral BGM, 5-burst Power-12 non-griefing explosions, Yokai Venom, and 4 full Shulker Boxes of Daiyokai Elixir.
+5) Daiyokai Taion (大妖怪タイオン)
+6) Forest Harvest King (森の豊王)
+7) Erimaki Dragon, King of the Hell Forest (地獄の森の王エリマキドラゴン)
 '''
 
 [[dependencies.wolfboss]]
