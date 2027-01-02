@@ -1,6 +1,7 @@
 package com.wolfboss.entity;
 
 import com.wolfboss.WolfBossMod;
+import com.wolfboss.advancement.BossAdvancementHelper;
 import com.wolfboss.effect.StunEffect;
 import net.minecraft.core.particles.BlockParticleOption;
 import net.minecraft.core.particles.ParticleTypes;
@@ -157,6 +158,7 @@ public class StormBoulderEntity extends Entity {
                             .subtract(this.position()).normalize().scale(1.45D);
                     this.setDeltaMovement(reflect);
                     this.level().playSound(null, player.blockPosition(), WolfBossMod.PARRY_CLANG.get(), SoundSource.PLAYERS, 2.0F, 1.0F);
+                    BossAdvancementHelper.grant(player, "parry_storm_boulder");
                     if (this.level() instanceof ServerLevel sl) {
                         sl.sendParticles(ParticleTypes.FLASH, this.getX(), this.getY(), this.getZ(), 1, 0, 0, 0, 0);
                         sl.sendParticles(ParticleTypes.CRIT, this.getX(), this.getY(), this.getZ(), 18, 0.5D, 0.5D, 0.5D, 0.2D);

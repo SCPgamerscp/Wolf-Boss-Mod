@@ -1,0 +1,29 @@
+{
+  "parent": "wolfboss:root",
+  "display": {
+    "icon": {
+      "item": "wolfboss:wolf_king_horn"
+    },
+    "title": {
+      "translate": "advancement.wolfboss.summon.title"
+    },
+    "description": {
+      "translate": "advancement.wolfboss.summon.desc"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "triggered": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "rewards": {
+    "experience": 150,
+    "loot": [
+      "wolfboss:rewards/enchanted_golden_apple_10"
+    ]
+  }
+}

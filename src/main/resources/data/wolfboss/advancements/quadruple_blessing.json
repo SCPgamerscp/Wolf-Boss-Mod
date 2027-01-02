@@ -1,0 +1,37 @@
+{
+  "parent": "wolfboss:drink_underworld_elixir",
+  "display": {
+    "icon": {
+      "item": "minecraft:enchanted_golden_apple"
+    },
+    "title": {
+      "translate": "advancement.wolfboss.quadruple_blessing.title"
+    },
+    "description": {
+      "translate": "advancement.wolfboss.quadruple_blessing.desc"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "all_four_blessings": {
+      "trigger": "minecraft:effects_changed",
+      "conditions": {
+        "effects": {
+          "wolfboss:underworld_blessing": {},
+          "wolfboss:yokai_blessing": {},
+          "wolfboss:bear_king_blessing": {},
+          "wolfboss:hell_dragon_blessing": {}
+        }
+      }
+    }
+  },
+  "rewards": {
+    "experience": 2500,
+    "loot": [
+      "wolfboss:rewards/enchanted_golden_apple_10"
+    ]
+  }
+}

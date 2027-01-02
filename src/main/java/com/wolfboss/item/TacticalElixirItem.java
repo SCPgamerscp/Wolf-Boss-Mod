@@ -1,6 +1,8 @@
 package com.wolfboss.item;
 
 import com.wolfboss.WolfBossMod;
+import net.minecraft.advancements.CriteriaTriggers;
+import net.minecraft.server.level.ServerPlayer;
 import net.minecraft.sounds.SoundEvents;
 import net.minecraft.sounds.SoundSource;
 import net.minecraft.world.InteractionHand;
@@ -40,6 +42,9 @@ public class TacticalElixirItem extends Item {
                     player.addEffect(new MobEffectInstance(MobEffects.DIG_SPEED, 200, 1));
                     player.addEffect(new MobEffectInstance(MobEffects.ABSORPTION, 200, 1));
                 }
+            }
+            if (player instanceof ServerPlayer sp) {
+                CriteriaTriggers.CONSUME_ITEM.trigger(sp, stack);
             }
             level.playSound(null, player.blockPosition(), SoundEvents.GENERIC_DRINK, SoundSource.PLAYERS, 1.0F, 1.1F);
             player.getCooldowns().addCooldown(this, 60);

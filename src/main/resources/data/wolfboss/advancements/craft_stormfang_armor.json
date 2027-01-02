@@ -1,0 +1,58 @@
+{
+  "parent": "wolfboss:craft_wolf_cloak",
+  "display": {
+    "icon": {
+      "item": "wolfboss:stormfang_leggings"
+    },
+    "title": {
+      "translate": "advancement.wolfboss.craft_stormfang_armor.title"
+    },
+    "description": {
+      "translate": "advancement.wolfboss.craft_stormfang_armor.desc"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "has_leggings": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "wolfboss:stormfang_leggings"
+            ]
+          }
+        ]
+      }
+    },
+    "has_boots": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "wolfboss:stormfang_boots"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "has_leggings"
+    ],
+    [
+      "has_boots"
+    ]
+  ],
+  "rewards": {
+    "experience": 400,
+    "loot": [
+      "wolfboss:rewards/enchanted_golden_apple_10"
+    ]
+  }
+}

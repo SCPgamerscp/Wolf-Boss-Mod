@@ -1,0 +1,36 @@
+{
+  "parent": "wolfboss:use_crimson_elixir",
+  "display": {
+    "icon": {
+      "item": "wolfboss:stamina_tonic"
+    },
+    "title": {
+      "translate": "advancement.wolfboss.use_stamina_tonic.title"
+    },
+    "description": {
+      "translate": "advancement.wolfboss.use_stamina_tonic.desc"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "used_tonic": {
+      "trigger": "minecraft:consume_item",
+      "conditions": {
+        "item": {
+          "items": [
+            "wolfboss:stamina_tonic"
+          ]
+        }
+      }
+    }
+  },
+  "rewards": {
+    "experience": 150,
+    "loot": [
+      "wolfboss:rewards/enchanted_golden_apple_10"
+    ]
+  }
+}

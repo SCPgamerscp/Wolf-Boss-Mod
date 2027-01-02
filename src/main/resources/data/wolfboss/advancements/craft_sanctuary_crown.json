@@ -1,0 +1,38 @@
+{
+  "parent": "wolfboss:craft_wolf_cloak",
+  "display": {
+    "icon": {
+      "item": "wolfboss:sanctuary_crown"
+    },
+    "title": {
+      "translate": "advancement.wolfboss.craft_sanctuary_crown.title"
+    },
+    "description": {
+      "translate": "advancement.wolfboss.craft_sanctuary_crown.desc"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "has_crown": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "wolfboss:sanctuary_crown"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "rewards": {
+    "experience": 350,
+    "loot": [
+      "wolfboss:rewards/enchanted_golden_apple_10"
+    ]
+  }
+}

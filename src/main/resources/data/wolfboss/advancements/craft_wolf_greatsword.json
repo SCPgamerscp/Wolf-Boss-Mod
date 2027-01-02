@@ -1,0 +1,38 @@
+{
+  "parent": "wolfboss:root",
+  "display": {
+    "icon": {
+      "item": "wolfboss:wolf_king_greatsword"
+    },
+    "title": {
+      "translate": "advancement.wolfboss.craft_wolf_greatsword.title"
+    },
+    "description": {
+      "translate": "advancement.wolfboss.craft_wolf_greatsword.desc"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "has_greatsword": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "wolfboss:wolf_king_greatsword"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "rewards": {
+    "experience": 350,
+    "loot": [
+      "wolfboss:rewards/enchanted_golden_apple_10"
+    ]
+  }
+}

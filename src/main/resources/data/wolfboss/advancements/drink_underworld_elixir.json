@@ -1,0 +1,36 @@
+{
+  "parent": "wolfboss:root",
+  "display": {
+    "icon": {
+      "item": "wolfboss:underworld_elixir"
+    },
+    "title": {
+      "translate": "advancement.wolfboss.drink_underworld_elixir.title"
+    },
+    "description": {
+      "translate": "advancement.wolfboss.drink_underworld_elixir.desc"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "drank_underworld": {
+      "trigger": "minecraft:consume_item",
+      "conditions": {
+        "item": {
+          "items": [
+            "wolfboss:underworld_elixir"
+          ]
+        }
+      }
+    }
+  },
+  "rewards": {
+    "experience": 400,
+    "loot": [
+      "wolfboss:rewards/enchanted_golden_apple_10"
+    ]
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "parent": "wolfboss:use_crimson_elixir",
+  "display": {
+    "icon": {
+      "item": "wolfboss:mist_flask"
+    },
+    "title": {
+      "translate": "advancement.wolfboss.use_mist_flask.title"
+    },
+    "description": {
+      "translate": "advancement.wolfboss.use_mist_flask.desc"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "used_mist": {
+      "trigger": "minecraft:consume_item",
+      "conditions": {
+        "item": {
+          "items": [
+            "wolfboss:mist_flask"
+          ]
+        }
+      }
+    }
+  },
+  "rewards": {
+    "experience": 150,
+    "loot": [
+      "wolfboss:rewards/enchanted_golden_apple_10"
+    ]
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "parent": "wolfboss:craft_wolf_greatsword",
+  "display": {
+    "icon": {
+      "item": "wolfboss:stormfang_hammer"
+    },
+    "title": {
+      "translate": "advancement.wolfboss.craft_stormfang_hammer.title"
+    },
+    "description": {
+      "translate": "advancement.wolfboss.craft_stormfang_hammer.desc"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "has_hammer": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "wolfboss:stormfang_hammer"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "rewards": {
+    "experience": 400,
+    "loot": [
+      "wolfboss:rewards/enchanted_golden_apple_10"
+    ]
+  }
+}

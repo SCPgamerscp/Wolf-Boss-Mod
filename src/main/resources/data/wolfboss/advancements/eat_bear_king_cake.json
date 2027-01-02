@@ -1,0 +1,36 @@
+{
+  "parent": "wolfboss:drink_underworld_elixir",
+  "display": {
+    "icon": {
+      "item": "wolfboss:bear_king_cake"
+    },
+    "title": {
+      "translate": "advancement.wolfboss.eat_bear_king_cake.title"
+    },
+    "description": {
+      "translate": "advancement.wolfboss.eat_bear_king_cake.desc"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "ate_cake": {
+      "trigger": "minecraft:consume_item",
+      "conditions": {
+        "item": {
+          "items": [
+            "wolfboss:bear_king_cake"
+          ]
+        }
+      }
+    }
+  },
+  "rewards": {
+    "experience": 500,
+    "loot": [
+      "wolfboss:rewards/enchanted_golden_apple_10"
+    ]
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "parent": "wolfboss:root",
+  "display": {
+    "icon": {
+      "item": "wolfboss:bear_king_offering"
+    },
+    "title": {
+      "translate": "advancement.wolfboss.summon_bear_king.title"
+    },
+    "description": {
+      "translate": "advancement.wolfboss.summon_bear_king.desc"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "triggered": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "rewards": {
+    "experience": 250,
+    "loot": [
+      "wolfboss:rewards/enchanted_golden_apple_10"
+    ]
+  }
+}

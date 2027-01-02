@@ -1,5 +1,5 @@
 {
-  "parent": "wolfboss:root",
+  "parent": "wolfboss:three_kings_conqueror",
   "display": {
     "icon": {
       "item": "wolfboss:underworld_offering"
@@ -13,7 +13,7 @@
     "frame": "challenge",
     "show_toast": true,
     "announce_to_chat": true,
-    "hidden": true
+    "hidden": false
   },
   "criteria": {
     "killed_wolf_boss": {
@@ -62,5 +62,11 @@
     [
       "killed_gravehound"
     ]
-  ]
+  ],
+  "rewards": {
+    "experience": 1500,
+    "loot": [
+      "wolfboss:rewards/enchanted_golden_apple_10"
+    ]
+  }
 }

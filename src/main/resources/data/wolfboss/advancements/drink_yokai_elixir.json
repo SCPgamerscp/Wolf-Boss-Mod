@@ -1,0 +1,36 @@
+{
+  "parent": "wolfboss:drink_underworld_elixir",
+  "display": {
+    "icon": {
+      "item": "wolfboss:yokai_elixir"
+    },
+    "title": {
+      "translate": "advancement.wolfboss.drink_yokai_elixir.title"
+    },
+    "description": {
+      "translate": "advancement.wolfboss.drink_yokai_elixir.desc"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "drank_yokai": {
+      "trigger": "minecraft:consume_item",
+      "conditions": {
+        "item": {
+          "items": [
+            "wolfboss:yokai_elixir"
+          ]
+        }
+      }
+    }
+  },
+  "rewards": {
+    "experience": 450,
+    "loot": [
+      "wolfboss:rewards/enchanted_golden_apple_10"
+    ]
+  }
+}

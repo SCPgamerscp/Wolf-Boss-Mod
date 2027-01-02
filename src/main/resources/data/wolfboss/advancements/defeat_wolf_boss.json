@@ -1,5 +1,5 @@
 {
-  "parent": "wolfboss:root",
+  "parent": "wolfboss:summon_wolf_boss",
   "display": {
     "icon": {
       "item": "wolfboss:wolf_king_fang"
@@ -12,7 +12,8 @@
     },
     "frame": "challenge",
     "show_toast": true,
-    "announce_to_chat": true
+    "announce_to_chat": true,
+    "hidden": false
   },
   "criteria": {
     "killed_wolf_boss": {
@@ -23,5 +24,11 @@
         }
       }
     }
+  },
+  "rewards": {
+    "experience": 500,
+    "loot": [
+      "wolfboss:rewards/enchanted_golden_apple_10"
+    ]
   }
 }

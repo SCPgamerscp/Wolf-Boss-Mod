@@ -1,0 +1,36 @@
+{
+  "parent": "wolfboss:harvest_rice",
+  "display": {
+    "icon": {
+      "item": "wolfboss:gyudon"
+    },
+    "title": {
+      "translate": "advancement.wolfboss.eat_gyudon.title"
+    },
+    "description": {
+      "translate": "advancement.wolfboss.eat_gyudon.desc"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "ate_gyudon": {
+      "trigger": "minecraft:consume_item",
+      "conditions": {
+        "item": {
+          "items": [
+            "wolfboss:gyudon"
+          ]
+        }
+      }
+    }
+  },
+  "rewards": {
+    "experience": 300,
+    "loot": [
+      "wolfboss:rewards/enchanted_golden_apple_10"
+    ]
+  }
+}

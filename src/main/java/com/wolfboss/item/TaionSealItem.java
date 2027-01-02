@@ -1,6 +1,7 @@
 package com.wolfboss.item;
 
 import com.wolfboss.WolfBossMod;
+import com.wolfboss.advancement.BossAdvancementHelper;
 import com.wolfboss.entity.TaionEntity;
 import net.minecraft.ChatFormatting;
 import net.minecraft.core.particles.ParticleTypes;
@@ -40,6 +41,7 @@ public class TaionSealItem extends Item {
                 sl.sendParticles(ParticleTypes.ELECTRIC_SPARK, spawnPos.x, spawnPos.y + 2.0D, spawnPos.z, 50, 2.2D, 1.8D, 2.2D, 0.08D);
                 player.displayClientMessage(Component.translatable("message.wolfboss.taion_summon")
                         .withStyle(ChatFormatting.GOLD, ChatFormatting.BOLD), true);
+                BossAdvancementHelper.grant(player, "summon_taion");
                 if (!player.getAbilities().instabuild) {
                     stack.shrink(1);
                 }

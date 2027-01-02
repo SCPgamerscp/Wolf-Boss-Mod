@@ -1,0 +1,138 @@
+{
+  "parent": "wolfboss:parry_storm_boulder",
+  "display": {
+    "icon": {
+      "item": "minecraft:fermented_spider_eye"
+    },
+    "title": {
+      "translate": "advancement.wolfboss.cursed_challenger.title"
+    },
+    "description": {
+      "translate": "advancement.wolfboss.cursed_challenger.desc"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "got_bleeding": {
+      "trigger": "minecraft:effects_changed",
+      "conditions": {
+        "effects": {
+          "wolfboss:bleeding": {}
+        }
+      }
+    },
+    "got_wolf_dread": {
+      "trigger": "minecraft:effects_changed",
+      "conditions": {
+        "effects": {
+          "wolfboss:wolf_dread": {}
+        }
+      }
+    },
+    "got_stun": {
+      "trigger": "minecraft:effects_changed",
+      "conditions": {
+        "effects": {
+          "wolfboss:stun": {}
+        }
+      }
+    },
+    "got_wither_rot": {
+      "trigger": "minecraft:effects_changed",
+      "conditions": {
+        "effects": {
+          "wolfboss:wither_rot": {}
+        }
+      }
+    },
+    "got_flesh_decay": {
+      "trigger": "minecraft:effects_changed",
+      "conditions": {
+        "effects": {
+          "wolfboss:flesh_decay": {}
+        }
+      }
+    },
+    "got_violent_spin": {
+      "trigger": "minecraft:effects_changed",
+      "conditions": {
+        "effects": {
+          "wolfboss:violent_spin": {}
+        }
+      }
+    },
+    "got_yokai_poison": {
+      "trigger": "minecraft:effects_changed",
+      "conditions": {
+        "effects": {
+          "wolfboss:yokai_poison": {}
+        }
+      }
+    },
+    "got_lethal_bleeding": {
+      "trigger": "minecraft:effects_changed",
+      "conditions": {
+        "effects": {
+          "wolfboss:lethal_bleeding": {}
+        }
+      }
+    },
+    "got_hellfire_mark": {
+      "trigger": "minecraft:effects_changed",
+      "conditions": {
+        "effects": {
+          "wolfboss:hellfire_mark": {}
+        }
+      }
+    },
+    "got_fall_curse": {
+      "trigger": "minecraft:effects_changed",
+      "conditions": {
+        "effects": {
+          "wolfboss:fall_curse": {}
+        }
+      }
+    }
+  },
+  "requirements": [
+    [
+      "got_bleeding"
+    ],
+    [
+      "got_wolf_dread"
+    ],
+    [
+      "got_stun"
+    ],
+    [
+      "got_wither_rot"
+    ],
+    [
+      "got_flesh_decay"
+    ],
+    [
+      "got_violent_spin"
+    ],
+    [
+      "got_yokai_poison"
+    ],
+    [
+      "got_lethal_bleeding"
+    ],
+    [
+      "got_hellfire_mark"
+    ],
+    [
+      "got_fall_curse"
+    ]
+  ],
+  "rewards": {
+    "experience": 1800,
+    "loot": [
+      "wolfboss:rewards/enchanted_golden_apple_10"
+    ]
+  }
+}

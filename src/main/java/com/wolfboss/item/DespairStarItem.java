@@ -1,6 +1,7 @@
 package com.wolfboss.item;
 
 import com.wolfboss.WolfBossMod;
+import com.wolfboss.advancement.BossAdvancementHelper;
 import com.wolfboss.entity.ErimakiDragonEntity;
 import com.wolfboss.network.WolfBossNetwork;
 import net.minecraft.ChatFormatting;
@@ -80,6 +81,8 @@ public class DespairStarItem extends Item {
                 sp.sendSystemMessage(msg);
             }
         }
+
+        BossAdvancementHelper.grant(player, "summon_erimaki_dragon");
 
         if (!player.getAbilities().instabuild) {
             stack.shrink(1);

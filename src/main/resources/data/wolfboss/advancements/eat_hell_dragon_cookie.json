@@ -1,0 +1,36 @@
+{
+  "parent": "wolfboss:drink_underworld_elixir",
+  "display": {
+    "icon": {
+      "item": "wolfboss:hell_dragon_cookie"
+    },
+    "title": {
+      "translate": "advancement.wolfboss.eat_hell_dragon_cookie.title"
+    },
+    "description": {
+      "translate": "advancement.wolfboss.eat_hell_dragon_cookie.desc"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "ate_cookie": {
+      "trigger": "minecraft:consume_item",
+      "conditions": {
+        "item": {
+          "items": [
+            "wolfboss:hell_dragon_cookie"
+          ]
+        }
+      }
+    }
+  },
+  "rewards": {
+    "experience": 600,
+    "loot": [
+      "wolfboss:rewards/enchanted_golden_apple_10"
+    ]
+  }
+}

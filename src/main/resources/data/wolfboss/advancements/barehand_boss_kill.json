@@ -1,0 +1,29 @@
+{
+  "parent": "wolfboss:parry_storm_boulder",
+  "display": {
+    "icon": {
+      "item": "minecraft:rabbit_foot"
+    },
+    "title": {
+      "translate": "advancement.wolfboss.barehand_boss_kill.title"
+    },
+    "description": {
+      "translate": "advancement.wolfboss.barehand_boss_kill.desc"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "triggered": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "rewards": {
+    "experience": 2000,
+    "loot": [
+      "wolfboss:rewards/enchanted_golden_apple_10"
+    ]
+  }
+}

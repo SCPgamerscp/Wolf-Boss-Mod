@@ -1,0 +1,105 @@
+{
+  "parent": "wolfboss:three_kings_conqueror",
+  "display": {
+    "icon": {
+      "item": "minecraft:nether_star"
+    },
+    "title": {
+      "translate": "advancement.wolfboss.seven_kings_conqueror.title"
+    },
+    "description": {
+      "translate": "advancement.wolfboss.seven_kings_conqueror.desc"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "killed_wolf_boss": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "type": "wolfboss:wolf_boss"
+        }
+      }
+    },
+    "killed_deer_king": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "type": "wolfboss:deer_king"
+        }
+      }
+    },
+    "killed_boar_king": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "type": "wolfboss:boar_king"
+        }
+      }
+    },
+    "killed_gravehound": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "type": "wolfboss:gravehound"
+        }
+      }
+    },
+    "killed_taion": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "type": "wolfboss:taion"
+        }
+      }
+    },
+    "killed_bear_king": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "type": "wolfboss:bear_king"
+        }
+      }
+    },
+    "killed_erimaki_dragon": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "type": "wolfboss:erimaki_dragon"
+        }
+      }
+    }
+  },
+  "requirements": [
+    [
+      "killed_wolf_boss"
+    ],
+    [
+      "killed_deer_king"
+    ],
+    [
+      "killed_boar_king"
+    ],
+    [
+      "killed_gravehound"
+    ],
+    [
+      "killed_taion"
+    ],
+    [
+      "killed_bear_king"
+    ],
+    [
+      "killed_erimaki_dragon"
+    ]
+  ],
+  "rewards": {
+    "experience": 5000,
+    "loot": [
+      "wolfboss:rewards/enchanted_golden_apple_10"
+    ]
+  }
+}

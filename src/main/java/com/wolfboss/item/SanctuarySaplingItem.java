@@ -1,6 +1,7 @@
 package com.wolfboss.item;
 
 import com.wolfboss.WolfBossMod;
+import com.wolfboss.advancement.BossAdvancementHelper;
 import com.wolfboss.entity.DeerKingEntity;
 import com.wolfboss.network.WolfBossNetwork;
 import net.minecraft.core.particles.ParticleTypes;
@@ -47,6 +48,7 @@ public class SanctuarySaplingItem extends Item {
                 sl.playSound(null, player.blockPosition(), SoundEvents.BEACON_ACTIVATE, SoundSource.HOSTILE, 2.5F, 1.1F);
                 WolfBossNetwork.sendShakeNearby(sl, ahead, 42.0D, 1.6F, 22);
                 player.displayClientMessage(Component.translatable("message.wolfboss.deer_summon"), true);
+                BossAdvancementHelper.grant(player, "summon_deer_king");
             }
             player.getCooldowns().addCooldown(this, 100);
             if (!player.getAbilities().instabuild) {

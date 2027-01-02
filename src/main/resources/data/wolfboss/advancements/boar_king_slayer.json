@@ -1,5 +1,5 @@
 {
-  "parent": "wolfboss:root",
+  "parent": "wolfboss:summon_boar_king",
   "display": {
     "icon": {
       "item": "wolfboss:stormfang_tusk"
@@ -12,7 +12,8 @@
     },
     "frame": "challenge",
     "show_toast": true,
-    "announce_to_chat": true
+    "announce_to_chat": true,
+    "hidden": false
   },
   "criteria": {
     "killed_boar_king": {
@@ -23,5 +24,11 @@
         }
       }
     }
+  },
+  "rewards": {
+    "experience": 900,
+    "loot": [
+      "wolfboss:rewards/enchanted_golden_apple_10"
+    ]
   }
 }

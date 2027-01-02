@@ -1,6 +1,7 @@
 package com.wolfboss.item;
 
 import com.wolfboss.WolfBossMod;
+import com.wolfboss.advancement.BossAdvancementHelper;
 import com.wolfboss.entity.BoarKingEntity;
 import net.minecraft.core.particles.ParticleTypes;
 import net.minecraft.network.chat.Component;
@@ -46,6 +47,7 @@ public class StormfangOfferingItem extends Item {
                 sl.sendParticles(ParticleTypes.ELECTRIC_SPARK, spawnPos.x, player.getY() + 1.5D, spawnPos.z, 40, 1.8D, 1.5D, 1.8D, 0.1D);
                 sl.playSound(null, boar.blockPosition(), WolfBossMod.BOAR_ROAR.get(), SoundSource.HOSTILE, 2.5F, 0.9F);
                 player.displayClientMessage(Component.translatable("message.wolfboss.boar_summon"), true);
+                BossAdvancementHelper.grant(player, "summon_boar_king");
                 if (!player.getAbilities().instabuild) {
                     stack.shrink(1);
                 }

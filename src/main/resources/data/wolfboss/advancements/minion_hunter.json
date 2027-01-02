@@ -1,0 +1,105 @@
+{
+  "parent": "wolfboss:parry_storm_boulder",
+  "display": {
+    "icon": {
+      "item": "minecraft:iron_sword"
+    },
+    "title": {
+      "translate": "advancement.wolfboss.minion_hunter.title"
+    },
+    "description": {
+      "translate": "advancement.wolfboss.minion_hunter.desc"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "killed_pack_wolf": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "type": "wolfboss:pack_wolf"
+        }
+      }
+    },
+    "killed_deer_minion": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "type": "wolfboss:deer_minion"
+        }
+      }
+    },
+    "killed_guard_hoglin": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "type": "wolfboss:guard_hoglin"
+        }
+      }
+    },
+    "killed_wither_skeleton": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "type": "wolfboss:gravehound_wither_skeleton"
+        }
+      }
+    },
+    "killed_taion_minion": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "type": "wolfboss:taion_minion"
+        }
+      }
+    },
+    "killed_polar_bear": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "type": "wolfboss:bear_king_polar_bear"
+        }
+      }
+    },
+    "killed_hell_blaze": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "type": "wolfboss:hell_blaze"
+        }
+      }
+    }
+  },
+  "requirements": [
+    [
+      "killed_pack_wolf"
+    ],
+    [
+      "killed_deer_minion"
+    ],
+    [
+      "killed_guard_hoglin"
+    ],
+    [
+      "killed_wither_skeleton"
+    ],
+    [
+      "killed_taion_minion"
+    ],
+    [
+      "killed_polar_bear"
+    ],
+    [
+      "killed_hell_blaze"
+    ]
+  ],
+  "rewards": {
+    "experience": 1500,
+    "loot": [
+      "wolfboss:rewards/enchanted_golden_apple_10"
+    ]
+  }
+}

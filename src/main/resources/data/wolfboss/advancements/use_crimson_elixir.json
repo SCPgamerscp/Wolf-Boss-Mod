@@ -1,0 +1,36 @@
+{
+  "parent": "wolfboss:root",
+  "display": {
+    "icon": {
+      "item": "wolfboss:crimson_elixir"
+    },
+    "title": {
+      "translate": "advancement.wolfboss.use_crimson_elixir.title"
+    },
+    "description": {
+      "translate": "advancement.wolfboss.use_crimson_elixir.desc"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "used_crimson": {
+      "trigger": "minecraft:consume_item",
+      "conditions": {
+        "item": {
+          "items": [
+            "wolfboss:crimson_elixir"
+          ]
+        }
+      }
+    }
+  },
+  "rewards": {
+    "experience": 150,
+    "loot": [
+      "wolfboss:rewards/enchanted_golden_apple_10"
+    ]
+  }
+}

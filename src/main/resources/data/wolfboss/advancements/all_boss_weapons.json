@@ -1,0 +1,73 @@
+{
+  "parent": "wolfboss:craft_wolf_greatsword",
+  "display": {
+    "icon": {
+      "item": "wolfboss:wolf_king_greatsword"
+    },
+    "title": {
+      "translate": "advancement.wolfboss.all_boss_weapons.title"
+    },
+    "description": {
+      "translate": "advancement.wolfboss.all_boss_weapons.desc"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "has_greatsword": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "wolfboss:wolf_king_greatsword"
+            ]
+          }
+        ]
+      }
+    },
+    "has_staff": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "wolfboss:sanctuary_staff"
+            ]
+          }
+        ]
+      }
+    },
+    "has_hammer": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "wolfboss:stormfang_hammer"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "has_greatsword"
+    ],
+    [
+      "has_staff"
+    ],
+    [
+      "has_hammer"
+    ]
+  ],
+  "rewards": {
+    "experience": 1000,
+    "loot": [
+      "wolfboss:rewards/enchanted_golden_apple_10"
+    ]
+  }
+}

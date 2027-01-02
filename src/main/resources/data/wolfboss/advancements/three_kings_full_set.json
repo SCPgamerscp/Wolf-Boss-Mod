@@ -1,0 +1,29 @@
+{
+  "parent": "wolfboss:craft_wolf_cloak",
+  "display": {
+    "icon": {
+      "item": "wolfboss:sanctuary_crown"
+    },
+    "title": {
+      "translate": "advancement.wolfboss.three_kings_full_set.title"
+    },
+    "description": {
+      "translate": "advancement.wolfboss.three_kings_full_set.desc"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "triggered": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "rewards": {
+    "experience": 1200,
+    "loot": [
+      "wolfboss:rewards/enchanted_golden_apple_10"
+    ]
+  }
+}

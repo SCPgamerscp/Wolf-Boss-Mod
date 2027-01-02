@@ -1,5 +1,5 @@
 {
-  "parent": "wolfboss:root",
+  "parent": "wolfboss:three_kings_conqueror",
   "display": {
     "icon": {
       "item": "wolfboss:taion_seal"
@@ -13,7 +13,7 @@
     "frame": "challenge",
     "show_toast": true,
     "announce_to_chat": true,
-    "hidden": true
+    "hidden": false
   },
   "criteria": {
     "killed_wolf_boss": {
@@ -73,5 +73,11 @@
     [
       "killed_taion"
     ]
-  ]
+  ],
+  "rewards": {
+    "experience": 2000,
+    "loot": [
+      "wolfboss:rewards/enchanted_golden_apple_10"
+    ]
+  }
 }

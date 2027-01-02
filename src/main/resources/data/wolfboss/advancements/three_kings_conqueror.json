@@ -13,7 +13,7 @@
     "frame": "challenge",
     "show_toast": true,
     "announce_to_chat": true,
-    "hidden": true
+    "hidden": false
   },
   "criteria": {
     "killed_wolf_boss": {
@@ -51,5 +51,11 @@
     [
       "killed_boar_king"
     ]
-  ]
+  ],
+  "rewards": {
+    "experience": 1000,
+    "loot": [
+      "wolfboss:rewards/enchanted_golden_apple_10"
+    ]
+  }
 }

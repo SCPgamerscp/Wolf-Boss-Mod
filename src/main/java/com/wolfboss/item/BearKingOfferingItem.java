@@ -1,6 +1,7 @@
 package com.wolfboss.item;
 
 import com.wolfboss.WolfBossMod;
+import com.wolfboss.advancement.BossAdvancementHelper;
 import com.wolfboss.entity.BearKingEntity;
 import com.wolfboss.network.WolfBossNetwork;
 import net.minecraft.ChatFormatting;
@@ -88,6 +89,8 @@ public class BearKingOfferingItem extends Item {
                 sp.sendSystemMessage(msg);
             }
         }
+
+        BossAdvancementHelper.grant(player, "summon_bear_king");
 
         if (!player.getAbilities().instabuild) {
             stack.shrink(1);

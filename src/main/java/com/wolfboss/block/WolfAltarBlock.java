@@ -1,6 +1,7 @@
 package com.wolfboss.block;
 
 import com.wolfboss.WolfBossMod;
+import com.wolfboss.advancement.BossAdvancementHelper;
 import com.wolfboss.entity.WolfBossEntity;
 import com.wolfboss.network.WolfBossNetwork;
 import net.minecraft.core.BlockPos;
@@ -42,6 +43,7 @@ public class WolfAltarBlock extends Block {
         if (player.isShiftKeyDown()) {
             buildRuinsArenaRing(sl, pos);
             player.displayClientMessage(Component.translatable("message.wolfboss.arena_built"), true);
+            BossAdvancementHelper.grant(player, "unfold_ruins_arena");
             return InteractionResult.CONSUME;
         }
 
@@ -71,6 +73,7 @@ public class WolfAltarBlock extends Block {
         WolfBossNetwork.sendShakeNearby(level, Vec3.atCenterOf(pos), 40.0D, 1.5F, 20);
         if (summoner != null) {
             summoner.displayClientMessage(Component.translatable("message.wolfboss.summon"), true);
+            BossAdvancementHelper.grant(summoner, "summon_wolf_boss");
         }
     }
 

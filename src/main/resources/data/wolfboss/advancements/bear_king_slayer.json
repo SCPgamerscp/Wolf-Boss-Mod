@@ -1,0 +1,34 @@
+{
+  "parent": "wolfboss:summon_bear_king",
+  "display": {
+    "icon": {
+      "item": "wolfboss:bear_king_cake"
+    },
+    "title": {
+      "translate": "advancement.wolfboss.bear_king_slayer.title"
+    },
+    "description": {
+      "translate": "advancement.wolfboss.bear_king_slayer.desc"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "killed_bear_king": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "type": "wolfboss:bear_king"
+        }
+      }
+    }
+  },
+  "rewards": {
+    "experience": 2200,
+    "loot": [
+      "wolfboss:rewards/enchanted_golden_apple_10"
+    ]
+  }
+}

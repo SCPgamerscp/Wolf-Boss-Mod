@@ -1,0 +1,38 @@
+{
+  "parent": "wolfboss:craft_wolf_greatsword",
+  "display": {
+    "icon": {
+      "item": "wolfboss:sanctuary_staff"
+    },
+    "title": {
+      "translate": "advancement.wolfboss.craft_sanctuary_staff.title"
+    },
+    "description": {
+      "translate": "advancement.wolfboss.craft_sanctuary_staff.desc"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "has_staff": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "wolfboss:sanctuary_staff"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "rewards": {
+    "experience": 350,
+    "loot": [
+      "wolfboss:rewards/enchanted_golden_apple_10"
+    ]
+  }
+}

@@ -1,9 +1,13 @@
 package com.wolfboss.event;
 
 import com.wolfboss.WolfBossMod;
+import com.wolfboss.advancement.BossAdvancementHelper;
 import com.wolfboss.entity.BoarKingEntity;
+import com.wolfboss.entity.ErimakiDragonEntity;
 import net.minecraft.core.particles.ParticleTypes;
 import net.minecraft.server.level.ServerLevel;
+import net.minecraft.server.level.ServerPlayer;
+import net.minecraft.world.damagesource.DamageSource;
 import net.minecraft.world.damagesource.DamageTypes;
 import net.minecraft.world.effect.MobEffectInstance;
 import net.minecraft.world.effect.MobEffects;
@@ -19,6 +23,7 @@ import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.phys.Vec3;
 import net.minecraftforge.event.entity.living.LivingAttackEvent;
+import net.minecraftforge.event.entity.living.LivingDeathEvent;
 import net.minecraft.world.level.Level;
 import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.Blocks;
@@ -119,6 +124,7 @@ public class BossEventHandlers {
             if (fullSet) {
                 refreshBuff(player, MobEffects.DAMAGE_RESISTANCE, 2);
                 refreshBuff(player, MobEffects.REGENERATION, 2);
+                BossAdvancementHelper.grant(player, "three_kings_full_set");
             }
         }
     }
@@ -134,6 +140,13 @@ public class BossEventHandlers {
     public static void onPlayerAttack(AttackEntityEvent event) {
         if (event.getEntity().hasEffect(WolfBossMod.STUN.get())) {
             event.setCanceled(true);
+            return;
+        }
+        if (!event.getEntity().level().isClientSide
+                && event.getEntity() instanceof ServerPlayer sp
+                && BossAdvancementHelper.isWolfBoss(event.getTarget())) {
+            event.getTarget().getPersistentData().putUUID("wolfboss_last_attacker", sp.getUUID());
+            event.getTarget().getPersistentData().putLong("wolfboss_last_attack_tick", sp.level().getGameTime());
         }
     }
 
@@ -158,6 +171,17 @@ public class BossEventHandlers {
     public static void onLivingHurt(LivingHurtEvent event) {
         LivingEntity victim = event.getEntity();
         float amount = event.getAmount();
+
+        // Track boss hit count and pre-hit HP for one-shot advancement detection
+        if (!victim.level().isClientSide && BossAdvancementHelper.isWolfBoss(victim) && amount > 0.0F) {
+            var pd = victim.getPersistentData();
+            pd.putInt("wolfboss_hit_count", pd.getInt("wolfboss_hit_count") + 1);
+            pd.putFloat("wolfboss_hp_before_hit", victim.getHealth());
+            if (event.getSource().getEntity() instanceof ServerPlayer sp) {
+                pd.putUUID("wolfboss_last_attacker", sp.getUUID());
+                pd.putLong("wolfboss_last_attack_tick", sp.level().getGameTime());
+            }
+        }
 
         // 1. Underworld Blessing (冥府の加護) 3x + Bear King Blessing (森の豊王の加護) 4x outgoing damage (multiplicative!)
         if (event.getSource().getEntity() instanceof LivingEntity attacker) {
@@ -227,6 +251,70 @@ public class BossEventHandlers {
         }
 
         event.setAmount(amount);
+    }
+
+    @SubscribeEvent
+    public static void onLivingDeath(LivingDeathEvent event) {
+        LivingEntity boss = event.getEntity();
+        if (boss.level().isClientSide || !BossAdvancementHelper.isWolfBoss(boss)) return;
+
+        DamageSource source = event.getSource();
+        ServerPlayer killer = null;
+        if (source.getEntity() instanceof ServerPlayer sp) {
+            killer = sp;
+        } else if (boss.getKillCredit() instanceof ServerPlayer sp) {
+            killer = sp;
+        } else if (boss.getLastHurtByMob() instanceof ServerPlayer sp) {
+            killer = sp;
+        } else if (boss.level() instanceof ServerLevel sl) {
+            var pd = boss.getPersistentData();
+            if (pd.hasUUID("wolfboss_last_attacker")
+                    && (sl.getGameTime() - pd.getLong("wolfboss_last_attack_tick")) <= 10L) {
+                Player p = sl.getPlayerByUUID(pd.getUUID("wolfboss_last_attacker"));
+                if (p instanceof ServerPlayer sp) {
+                    killer = sp;
+                }
+            }
+        }
+
+        if (killer != null) {
+            // No-armor boss kill challenge
+            if (killer.getItemBySlot(EquipmentSlot.HEAD).isEmpty()
+                    && killer.getItemBySlot(EquipmentSlot.CHEST).isEmpty()
+                    && killer.getItemBySlot(EquipmentSlot.LEGS).isEmpty()
+                    && killer.getItemBySlot(EquipmentSlot.FEET).isEmpty()) {
+                BossAdvancementHelper.grant(killer, "no_armor_boss_kill");
+            }
+            // Barehand melee finish challenge
+            if (killer.getMainHandItem().isEmpty() && source.getDirectEntity() == killer) {
+                BossAdvancementHelper.grant(killer, "barehand_boss_kill");
+            }
+            // Defeat Erimaki Dragon while cursed with Hellfire Mark
+            if (boss instanceof ErimakiDragonEntity && killer.hasEffect(WolfBossMod.HELLFIRE_MARK.get())) {
+                BossAdvancementHelper.grant(killer, "hellfire_slayer");
+            }
+        }
+
+        // One-shot / instant-kill meme advancement: "キルコマンド? まな板? Avaritia?"
+        var pd = boss.getPersistentData();
+        int hitCount = pd.getInt("wolfboss_hit_count");
+        float hpBefore = pd.contains("wolfboss_hp_before_hit")
+                ? pd.getFloat("wolfboss_hp_before_hit")
+                : boss.getMaxHealth();
+        boolean isKillCommand = source.is(DamageTypes.GENERIC_KILL);
+        boolean isOneShot = isKillCommand || hitCount <= 1 || hpBefore >= boss.getMaxHealth() * 0.90F;
+
+        if (isOneShot) {
+            if (killer != null) {
+                BossAdvancementHelper.grant(killer, "one_shot_boss");
+            } else if (isKillCommand && boss.level() instanceof ServerLevel sl) {
+                for (ServerPlayer sp : sl.players()) {
+                    if (sp.distanceToSqr(boss) <= 64.0D * 64.0D) {
+                        BossAdvancementHelper.grant(sp, "one_shot_boss");
+                    }
+                }
+            }
+        }
     }
 
     @SubscribeEvent

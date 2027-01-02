@@ -1,6 +1,7 @@
 package com.wolfboss.item;
 
 import com.wolfboss.WolfBossMod;
+import com.wolfboss.advancement.BossAdvancementHelper;
 import com.wolfboss.entity.GravehoundEntity;
 import net.minecraft.ChatFormatting;
 import net.minecraft.core.particles.ParticleTypes;
@@ -40,6 +41,7 @@ public class UnderworldOfferingItem extends Item {
                 sl.sendParticles(ParticleTypes.SOUL, spawnPos.x, spawnPos.y + 1.8D, spawnPos.z, 40, 2.0D, 1.5D, 2.0D, 0.05D);
                 player.displayClientMessage(Component.translatable("message.wolfboss.gravehound_summon")
                         .withStyle(ChatFormatting.DARK_AQUA, ChatFormatting.BOLD), true);
+                BossAdvancementHelper.grant(player, "summon_gravehound");
                 if (!player.getAbilities().instabuild) {
                     stack.shrink(1);
                 }
